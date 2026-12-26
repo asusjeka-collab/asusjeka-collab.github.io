@@ -1,0 +1,35 @@
+{
+    "name": "База ГАИ web — КоАП и ПДД РФ",
+    "short_name": "База ГАИ web",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0B192C",
+    "theme_color": "#0B192C",
+    "description": "Справочник по КоАП РФ, ПДД РФ и ФЗ «О полиции».",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
